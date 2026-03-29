@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "requirements",
+  "owner": {
+    "name": "Takakusaki",
+    "url": "https://github.com/555takakusaki"
+  },
+  "metadata": {
+    "description": "Structured requirements definition skills for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "requirements",
+      "description": "Structured requirements definition through iterative dialogue. Clarifies vague ideas via multi-phase questioning and outputs a requirements document with lifecycle management.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Takakusaki",
+        "url": "https://github.com/555takakusaki"
+      },
+      "homepage": "https://github.com/555takakusaki/requirements-plugin",
+      "source": "./",
+      "category": "productivity",
+      "tags": ["requirements", "planning", "documentation", "product-management", "要件定義", "基本設計", "仕様書", "プロダクト管理"]
+    }
+  ]
+}
